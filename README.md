@@ -133,6 +133,10 @@ Only for the normal way and by hand. The quick way already does this.
 3. At an airport with many runways, type them: `27L`, `27L 27R`, or `27L/27R` for arrivals and departures.
 4. Press **SEND NEW ATIS**.
 
+### With another controller
+
+1. What you send with **SEND NEW ATIS** appears within a few seconds in the window of the other controllers of the same airport who also have the plug-in.
+
 > [!NOTE]
 > The wind cannot be changed by hand. What you write in the weather fields is valid until the next METAR.
 
@@ -141,6 +145,7 @@ Only for the normal way and by hand. The quick way already does this.
 | Command | What it does |
 |---|---|
 | `.LFRATIS` | Opens or closes the window. |
+| `.LFRSYNC` | Switches the sharing with the other controllers on or off. |
 
 ## If something goes wrong
 

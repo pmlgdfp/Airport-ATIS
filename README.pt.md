@@ -133,6 +133,10 @@ Só no modo normal e à mão. O rápido já faz isto.
 3. Num aeroporto com muitas pistas, escreve-as: `27L`, `27L 27R`, ou `27L/27R` para chegadas e partidas.
 4. Carrega em **SEND NEW ATIS**.
 
+### Com outro controlador
+
+1. O que mandares com **SEND NEW ATIS** aparece em poucos segundos na janela dos outros controladores do mesmo aeroporto que também tenham o plugin.
+
 > [!NOTE]
 > O vento não se muda à mão. O que escreveres nos campos do tempo vale até ao METAR seguinte.
 
@@ -141,6 +145,7 @@ Só no modo normal e à mão. O rápido já faz isto.
 | Comando | O que faz |
 |---|---|
 | `.LFRATIS` | Abre ou fecha a janela. |
+| `.LFRSYNC` | Liga ou desliga a partilha com os outros controladores. |
 
 ## Se algo correr mal
 
