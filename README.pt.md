@@ -2,13 +2,15 @@
 
 O ATIS de qualquer aeroporto, feito e atualizado sozinho.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Airport-ATIS-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Airport-ATIS/releases/latest) · [Manual em PDF](manual/Airport-ATIS-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Airport-ATIS/total?label=downloads)
 
 ![Airport ATIS](images/airport-atis.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Airport-ATIS-Quick.exe`](download/Airport-ATIS-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Airport-ATIS-Quick.exe`](https://github.com/pmlgdfp/Airport-ATIS/releases/latest/download/Airport-ATIS-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRATIS` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -34,14 +36,14 @@ O **Airport ATIS** escreve o ATIS do aeroporto que ligares no EuroScope e manté
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Airport-ATIS/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Airport-ATIS-Quick.exe`](download/Airport-ATIS-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Airport-ATIS-Setup.exe`](download/Airport-ATIS-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Airport-ATIS.zip`](download/Airport-ATIS.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Airport-ATIS.dll`](download/Airport-ATIS.dll?raw=true) | Só o plugin. |
+| [`Airport-ATIS-Quick.exe`](https://github.com/pmlgdfp/Airport-ATIS/releases/latest/download/Airport-ATIS-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Airport-ATIS-Setup.exe`](https://github.com/pmlgdfp/Airport-ATIS/releases/latest/download/Airport-ATIS-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Airport-ATIS.zip`](https://github.com/pmlgdfp/Airport-ATIS/releases/latest/download/Airport-ATIS.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Airport-ATIS.dll`](https://github.com/pmlgdfp/Airport-ATIS/releases/latest/download/Airport-ATIS.dll) | Só o plugin. |
 
 ### Rápido
 
